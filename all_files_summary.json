@@ -1,0 +1,22 @@
+{
+  "backend/main.mo": "Empty Motoko actor serving as the backend entry point with no implemented methods.",
+  "feature_evidence.json": "Feature evidence report mapping implemented features (Header, Footer, Home page, etc.) to their source files, components, test IDs, and confidence levels.",
+  "frontend-file-summaries.txt": "JSON document containing one-sentence summaries for each frontend source file, describing their purpose and any notable fixes applied.",
+  "frontend/index.css": "Tailwind CSS entry file defining OKLCH-based CSS custom properties for light and dark color themes used throughout the app.",
+  "frontend/index.html": "HTML entry point with SEO meta tags, Open Graph/Twitter Card tags, Google Fonts preload for Playfair Display and Raleway, and the React root div.",
+  "frontend/src/App.tsx": "Defines the TanStack Router setup with five named routes (Home, Shop, Contact, Refund Policy, Privacy Policy) wrapped in a shared Layout component containing Header and Footer, plus a catch-all redirect to Home.",
+  "frontend/src/components/Footer.tsx": "Four-column footer displaying the brand logo, tagline, quick links, collections, contact details, and social icons (Facebook, Instagram, Phone, Email) with a gold divider and caffeine.ai attribution.",
+  "frontend/src/components/Header.tsx": "Sticky header with a top info bar, logo, brand name, desktop/mobile navigation links, scroll-aware background blur, and a gold 'Shop Now' CTA button.",
+  "frontend/src/hooks/useActor.ts": "Custom hook that creates and caches an ICP backend actor via TanStack Query, returning either an authenticated or anonymous actor based on the current Internet Identity, and invalidating dependent queries when the actor changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Provides a React context and hook for Internet Identity authentication, wrapping DFINITY's AuthClient to handle login, logout, and persisted identity state with status tracking.",
+  "frontend/src/hooks/useQueries.ts": "Placeholder module indicating no backend queries are needed since all product data is hardcoded in the frontend.",
+  "frontend/src/index.css": "Global CSS file that sets up Tailwind directives and defines a dark/earthy premium design system with CSS custom properties for colors, typography (Playfair Display and Raleway), and utility classes like gold gradients and hover effects.",
+  "frontend/src/main.tsx": "Application entry point that renders the React app wrapped with QueryClientProvider and InternetIdentityProvider into the root DOM element.",
+  "frontend/src/pages/Contact.tsx": "Contact page component displaying store address, phone, email, and social links alongside a contact form that composes and opens a mailto link with the submitted form data.",
+  "frontend/src/pages/Home.tsx": "Home page component featuring a hero banner, featured collections grid, full category listing, and a features/trust-signals section for Bikrom Garments.",
+  "frontend/src/pages/PrivacyPolicy.tsx": "Static Privacy Policy page outlining data collection, usage, sharing practices, and user rights for Bikrom Garments, styled consistently with the site's dark premium theme.",
+  "frontend/src/pages/RefundPolicy.tsx": "Renders the Bikrom Garments Refund Policy page with sections covering return window, non-returnable items, exchange policy, and related details in a styled dark-theme layout.",
+  "frontend/src/pages/Shop.tsx": "Renders the Shop/Collections page with a filterable product grid across 13 categories (shirts, jeans, t-shirts, etc.), each product showing name, price, optional original price, tag, and a WhatsApp order link.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration defining custom fonts (Playfair Display, Raleway), a dark premium color palette (gold, charcoal, cream), extended shadows, border radii, and plugins for typography, container queries, and animations.",
+  "project_state.json": "Tracks the overall project state for the Bikrom Garments premium e-commerce catalog site, documenting architecture decisions, color theme, 5-page structure, image requirements, and placeholder product/pricing details."
+}

@@ -1,0 +1,139 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.25rem;
+
+        /* Dark/Earthy Premium Palette - Light mode (still dark-themed for fashion) */
+        --background: 0.12 0.005 285;
+        --foreground: 0.93 0.015 75;
+        --card: 0.16 0.008 285;
+        --card-foreground: 0.93 0.015 75;
+        --popover: 0.18 0.008 285;
+        --popover-foreground: 0.93 0.015 75;
+        --primary: 0.78 0.12 75;
+        --primary-foreground: 0.12 0.005 285;
+        --secondary: 0.22 0.01 285;
+        --secondary-foreground: 0.93 0.015 75;
+        --muted: 0.20 0.008 285;
+        --muted-foreground: 0.62 0.02 75;
+        --accent: 0.78 0.12 75;
+        --accent-foreground: 0.12 0.005 285;
+        --destructive: 0.577 0.245 27.325;
+        --destructive-foreground: 0.985 0 0;
+        --border: 0.28 0.015 75;
+        --input: 0.22 0.01 285;
+        --ring: 0.78 0.12 75;
+
+        /* Chart colors */
+        --chart-1: 0.78 0.12 75;
+        --chart-2: 0.6 0.118 184.704;
+        --chart-3: 0.398 0.07 227.392;
+        --chart-4: 0.828 0.189 84.429;
+        --chart-5: 0.769 0.188 70.08;
+
+        /* Sidebar */
+        --sidebar: 0.14 0.006 285;
+        --sidebar-foreground: 0.93 0.015 75;
+        --sidebar-primary: 0.78 0.12 75;
+        --sidebar-primary-foreground: 0.12 0.005 285;
+        --sidebar-accent: 0.20 0.008 285;
+        --sidebar-accent-foreground: 0.93 0.015 75;
+        --sidebar-border: 0.28 0.015 75;
+        --sidebar-ring: 0.78 0.12 75;
+    }
+
+    .dark {
+        --background: 0.10 0.005 285;
+        --foreground: 0.93 0.015 75;
+        --card: 0.14 0.008 285;
+        --card-foreground: 0.93 0.015 75;
+        --popover: 0.16 0.008 285;
+        --popover-foreground: 0.93 0.015 75;
+        --primary: 0.78 0.12 75;
+        --primary-foreground: 0.10 0.005 285;
+        --secondary: 0.20 0.01 285;
+        --secondary-foreground: 0.93 0.015 75;
+        --muted: 0.18 0.008 285;
+        --muted-foreground: 0.60 0.02 75;
+        --accent: 0.78 0.12 75;
+        --accent-foreground: 0.10 0.005 285;
+        --destructive: 0.704 0.191 22.216;
+        --destructive-foreground: 0.985 0 0;
+        --border: 0.26 0.015 75;
+        --input: 0.20 0.01 285;
+        --ring: 0.78 0.12 75;
+        --sidebar: 0.12 0.006 285;
+        --sidebar-foreground: 0.93 0.015 75;
+        --sidebar-primary: 0.78 0.12 75;
+        --sidebar-primary-foreground: 0.10 0.005 285;
+        --sidebar-accent: 0.18 0.008 285;
+        --sidebar-accent-foreground: 0.93 0.015 75;
+        --sidebar-border: 0.26 0.015 75;
+        --sidebar-ring: 0.78 0.12 75;
+    }
+
+    * {
+        @apply border-border;
+    }
+
+    body {
+        @apply bg-background text-foreground;
+        font-family: 'Raleway', sans-serif;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+        font-family: 'Playfair Display', serif;
+    }
+}
+
+@layer utilities {
+    .font-serif {
+        font-family: 'Playfair Display', serif;
+    }
+    .font-sans {
+        font-family: 'Raleway', sans-serif;
+    }
+    .text-gold {
+        color: oklch(0.78 0.12 75);
+    }
+    .text-cream {
+        color: oklch(0.93 0.015 75);
+    }
+    .bg-charcoal {
+        background-color: oklch(0.12 0.005 285);
+    }
+    .bg-charcoal-light {
+        background-color: oklch(0.16 0.008 285);
+    }
+    .bg-charcoal-card {
+        background-color: oklch(0.18 0.01 285);
+    }
+    .border-gold {
+        border-color: oklch(0.78 0.12 75);
+    }
+    .border-gold-dim {
+        border-color: oklch(0.55 0.08 75);
+    }
+    .gold-gradient {
+        background: linear-gradient(135deg, oklch(0.78 0.12 75), oklch(0.65 0.10 65), oklch(0.78 0.12 75));
+    }
+    .hover-gold-underline {
+        position: relative;
+    }
+    .hover-gold-underline::after {
+        content: '';
+        position: absolute;
+        bottom: -2px;
+        left: 0;
+        width: 0;
+        height: 1px;
+        background-color: oklch(0.78 0.12 75);
+        transition: width 0.3s ease;
+    }
+    .hover-gold-underline:hover::after {
+        width: 100%;
+    }
+}

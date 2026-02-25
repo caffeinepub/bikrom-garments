@@ -1,0 +1,216 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Bikrom Garments Premium Catalog Website - Frontend Implementation",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Build responsive sticky Header component with logo, brand name, tagline, and navigation",
+      "acceptanceCriteria": [
+        "Logo appears in header using the generated logo image",
+        "Brand name and tagline are visible in the header",
+        "All 5 navigation links render and route correctly",
+        "Header remains fixed at top on scroll"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Header.tsx",
+          "operation": "create",
+          "description": "Create Header component with logo (frontend/public/assets/generated/bikrom-logo.dim_200x200.png), brand name 'BIKROM GARMENTS', tagline 'Where your fashion becomes a trend', and navigation links to Home, Shop, Contact Us, Refund Policy, and Privacy Policy. Apply sticky positioning with dark/earthy premium styling using charcoal background and gold accents. Use React Router Link components for navigation."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Build Footer component with logo, contact details, address, and social links",
+      "acceptanceCriteria": [
+        "All social/contact icons are present and link correctly",
+        "Address is displayed in the footer",
+        "Refund Policy and Privacy Policy links are present",
+        "Footer uses dark/earthy premium styling"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Footer.tsx",
+          "operation": "create",
+          "description": "Create Footer component displaying logo (frontend/public/assets/generated/bikrom-logo.dim_200x200.png), brand name, tagline, full address (Sonarpur Bazar, Hazari Market 1st Floor, Near New Vishal Garments, Kolkata - 700150), and contact/social icons linking to Facebook (https://www.facebook.com/share/1KeEphCQAY/), Instagram (https://www.instagram.com/bikrom_garments?igsh=OWNmMjJuOTA0Mjc5), phone (tel:+917980363499), and email (mailto:bikromdey@gmail.com). Include links to Refund Policy and Privacy Policy pages. Apply dark/earthy premium styling with charcoal background and gold accents."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Build Home page with hero banner, featured collections, brand story, and category grid",
+      "acceptanceCriteria": [
+        "Hero banner image displays full-width with text overlay and CTA",
+        "Featured collections section shows 4 category cards",
+        "Brand story section is present",
+        "All 12 category tiles appear in the shop-by-category grid",
+        "Page uses dark/earthy premium Bear House-inspired palette"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/Home.tsx",
+          "operation": "create",
+          "description": "Create Home page with: (1) Full-width hero banner section using frontend/public/assets/generated/hero-banner.dim_1920x900.png with headline 'BIKROM GARMENTS', tagline 'Where your fashion becomes a trend', and CTA button linking to /shop; (2) Featured Collections section with 4 category cards using category images (frontend/public/assets/generated/category-shirts.dim_800x500.png, category-outerwear.dim_800x500.png, category-casual.dim_800x500.png, category-bottoms.dim_800x500.png); (3) 'Our Story' section with brand description; (4) Shop by Category grid showing all 12 product categories. Apply dark/earthy premium styling with charcoal backgrounds, gold accents, and cream text."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Build Shop page displaying all 12 product categories with filtering and Contact to Order CTAs",
+      "acceptanceCriteria": [
+        "All 12 categories are represented",
+        "Each product card shows an image, name, and price in ₹",
+        "Category filter tabs work correctly",
+        "'Contact to Order' button links to Contact Us page",
+        "Page uses dark/earthy premium styling"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/Shop.tsx",
+          "operation": "create",
+          "description": "Create Shop page displaying all 12 product categories (Shirts, Jeans, T-shirts, Cotton Trousers, Trackpants, Cargo Joggers, Blazer, Jackets, Hoodies, Sweatshirts, Shorts, Polo T-shirts). Include category filter tabs at top. Each category shows at least 3 product cards with images from frontend/public/assets/generated/ (product-shirt.dim_600x750.png, product-jeans.dim_600x750.png, product-tshirt.dim_600x750.png, product-trousers.dim_600x750.png, product-trackpants.dim_600x750.png, product-cargo.dim_600x750.png, product-blazer.dim_600x750.png, product-jacket.dim_600x750.png, product-hoodie.dim_600x750.png, product-sweatshirt.dim_600x750.png, product-shorts.dim_600x750.png, product-polo.dim_600x750.png), product name, and sample pricing (₹499–₹2,999). Each product card has 'Contact to Order' button linking to /contact. Apply dark/earthy premium styling with charcoal backgrounds and gold accents."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Build Contact Us page with address, contact details, social links, and inquiry form",
+      "acceptanceCriteria": [
+        "Address, phone, and email are displayed with icons",
+        "Phone and email are clickable links",
+        "Social media icons link correctly",
+        "Google Maps link is present",
+        "Inquiry form has Name, Phone, Email, and Message fields"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/Contact.tsx",
+          "operation": "create",
+          "description": "Create Contact Us page displaying full address (Sonarpur Bazar, Hazari Market 1st Floor, Near New Vishal Garments, Kolkata - 700150), phone (+91-7980363499) with clickable tel: link, email (bikromdey@gmail.com) with clickable mailto: link, Facebook and Instagram icons with links, and Google Maps link for address. Include inquiry form with Name, Phone, Email, and Message fields. Apply dark/earthy premium styling with charcoal background and gold accents."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Build Refund Policy page with comprehensive return and exchange policy text",
+      "acceptanceCriteria": [
+        "Refund Policy page is accessible via navigation and footer",
+        "Policy text covers returns, exchanges, and contact method",
+        "Page uses consistent dark/earthy premium styling"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/RefundPolicy.tsx",
+          "operation": "create",
+          "description": "Create Refund Policy page with comprehensive refund and return policy text for Indian garments retail, covering return window, conditions, exchange policy, and return initiation instructions (contact via phone/email). Apply dark/earthy premium styling with charcoal background, gold accents, and cream text for readability."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Build Privacy Policy page with comprehensive privacy policy for Indian e-commerce",
+      "acceptanceCriteria": [
+        "Privacy Policy page is accessible via navigation and footer",
+        "Policy covers data collection, cookies, and contact",
+        "Page uses consistent dark/earthy premium styling"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/PrivacyPolicy.tsx",
+          "operation": "create",
+          "description": "Create Privacy Policy page with comprehensive privacy policy for Indian e-commerce, covering data collection, usage, third-party sharing, cookies, and contact information (bikromdey@gmail.com). Apply dark/earthy premium styling with charcoal background, gold accents, and cream text."
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Embed comprehensive SEO meta tags in HTML head for search visibility",
+      "acceptanceCriteria": [
+        "Meta title includes brand name and key location keywords",
+        "Meta description is present and relevant",
+        "All provided SEO keywords appear in meta keywords tag",
+        "Open Graph tags are present for social sharing"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/index.html",
+          "operation": "modify",
+          "description": "Update index.html to include comprehensive SEO meta tags: title 'Bikrom Garments – Best Garments Shop in Sonarpur, Kolkata | Men's Fashion Clothing Store', meta description, meta keywords covering all provided SEO terms (Fashion, Clothing Store, Men Clothing, Garments shop, Best Garments Shop Near Me, Best Clothing Store Near Me, Best Garments Shop in Sonarpur/Rajpur/Narendrapur/Garia/Kolkata, etc.), and Open Graph tags for social sharing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "summary": "Apply dark/earthy premium visual theme inspired by The Bear House across all pages",
+      "acceptanceCriteria": [
+        "All pages use dark charcoal/black background",
+        "Gold accents are used for buttons, borders, and highlights",
+        "Cream/off-white text is used for readability",
+        "Typography uses serif headings and sans-serif body",
+        "Theme is consistent across all 5 pages, header, and footer"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Update global styles to implement dark/earthy premium theme: deep charcoal/near-black backgrounds (#1a1a1a, #111), warm off-white/cream text (#f5f0e8), gold/champagne accents (#c9a84c, #d4a847), dark brown/espresso secondary backgrounds (#2c1810). Define typography with elegant serif font for headings and clean sans-serif for body text."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend Tailwind config to include custom dark/earthy premium color palette: charcoal/black primary backgrounds, cream text colors, gold accent colors, espresso secondary backgrounds. Add custom typography settings for serif headings and sans-serif body."
+        }
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "summary": "Set up React Router with routes for all 5 pages and shared layout",
+      "acceptanceCriteria": [
+        "All 5 routes render their respective pages",
+        "Header and Footer appear on every page",
+        "Navigation links route to the correct pages",
+        "404/unmatched routes redirect to Home"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Set up React Router with routes: / (Home), /shop (Shop), /contact (Contact Us), /refund-policy (Refund Policy), /privacy-policy (Privacy Policy). Create shared Layout component wrapping Header and Footer around all pages. Add 404 redirect to Home for unmatched routes."
+        }
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "summary": "Render all generated images as static assets from frontend/public/assets/generated/",
+      "acceptanceCriteria": [
+        "Logo renders correctly in header and footer",
+        "Hero banner image displays on Home page",
+        "Product and category images display on Shop page",
+        "All images load from /assets/generated/ path"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Header.tsx",
+          "operation": "modify",
+          "description": "Ensure Header component references logo from /assets/generated/bikrom-logo.dim_200x200.png"
+        },
+        {
+          "path": "frontend/src/components/Footer.tsx",
+          "operation": "modify",
+          "description": "Ensure Footer component references logo from /assets/generated/bikrom-logo.dim_200x200.png"
+        },
+        {
+          "path": "frontend/src/pages/Home.tsx",
+          "operation": "modify",
+          "description": "Ensure Home page references hero banner from /assets/generated/hero-banner.dim_1920x900.png and category images from /assets/generated/category-*.dim_800x500.png"
+        },
+        {
+          "path": "frontend/src/pages/Shop.tsx",
+          "operation": "modify",
+          "description": "Ensure Shop page references all product images from /assets/generated/product-*.dim_600x750.png"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "kind": "build_request",
+  "title": "Bikrom Garments Premium Catalog Website",
+  "projectName": "Bikrom Garments",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Build a responsive Header component with the Bikrom Garments logo (frontend/public/assets/generated/bikrom-logo.dim_200x200.png), brand name 'BIKROM GARMENTS', tagline 'Where your fashion becomes a trend', and navigation links to Home, Shop, Contact Us, Refund Policy, and Privacy Policy pages. The header must be sticky/fixed on scroll.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2",
+          "msg-6"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Logo appears in header using the generated logo image",
+        "Brand name and tagline are visible in the header",
+        "All 5 navigation links render and route correctly",
+        "Header remains fixed at top on scroll"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Build a Footer component that includes the Bikrom Garments logo, brand name, tagline, full address (Sonarpur Bazar, Hazari Market 1st Floor, Near New Vishal Garments, Kolkata - 700150), and social/contact icons with working links: Facebook (https://www.facebook.com/share/1KeEphCQAY/), Instagram (https://www.instagram.com/bikrom_garments?igsh=OWNmMjJuOTA0Mjc5), phone (+91-7980363499), and email (bikromdey@gmail.com). Footer links to Refund Policy and Privacy Policy pages.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All social/contact icons are present and link correctly",
+        "Address is displayed in the footer",
+        "Refund Policy and Privacy Policy links are present",
+        "Footer uses dark/earthy premium styling"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Build the Home page with: (1) A full-width hero banner section with a bold headline 'BIKROM GARMENTS', the tagline 'Where your fashion becomes a trend', and a CTA button linking to the Shop page, using the hero banner image (frontend/public/assets/generated/hero-banner.dim_1920x900.png); (2) A 'Featured Collections' section showcasing 4 highlighted product category cards using the collection images; (3) A 'Our Story' brand story section with a short description about Bikrom Garments; (4) A 'Shop by Category' grid section showing all 12 product categories.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2",
+          "msg-5"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero banner image displays full-width with text overlay and CTA",
+        "Featured collections section shows 4 category cards",
+        "Brand story section is present",
+        "All 12 category tiles appear in the shop-by-category grid",
+        "Page uses dark/earthy premium Bear House-inspired palette"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Build the Shop/Collections page that displays all 12 product categories (Shirts, Jeans, T-shirts, Cotton Trousers, Trackpants, Cargo Joggers, Blazer, Jackets, Hoodies, Sweatshirts, Shorts, Polo T-shirts). Each category section shows at least 3 product cards with a placeholder garment image, product name, and sample pricing between ₹499–₹2,999. Include a category filter/tab bar at the top to filter by category. Each product card shows a 'Contact to Order' button that links to the Contact Us page.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2",
+          "msg-4",
+          "msg-5"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All 12 categories are represented",
+        "Each product card shows an image, name, and price in ₹",
+        "Category filter tabs work correctly",
+        "'Contact to Order' button links to Contact Us page",
+        "Page uses dark/earthy premium styling"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Build the Contact Us page with: full address (Sonarpur Bazar, Hazari Market 1st Floor, Near New Vishal Garments, Kolkata - 700150), phone number (+91-7980363499) with a phone icon and clickable tel: link, email (bikromdey@gmail.com) with an email icon and clickable mailto: link, Facebook and Instagram icons with their respective links, and a Google Maps link for the address. Include a simple inquiry form with fields for Name, Phone, Email, and Message.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Address, phone, and email are displayed with icons",
+        "Phone and email are clickable links",
+        "Social media icons link correctly",
+        "Google Maps link is present",
+        "Inquiry form has Name, Phone, Email, and Message fields"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Build the Refund Policy page with a comprehensive refund and return policy text appropriate for a garments/clothing retail store in India, covering return window, conditions for return, exchange policy, and how to initiate a return (directing customers to contact via phone or email).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Refund Policy page is accessible via navigation and footer",
+        "Policy text covers returns, exchanges, and contact method",
+        "Page uses consistent dark/earthy premium styling"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Build the Privacy Policy page with a comprehensive privacy policy appropriate for an Indian e-commerce catalog website, covering data collection, usage, third-party sharing, cookies, and contact information for privacy queries (bikromdey@gmail.com).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Privacy Policy page is accessible via navigation and footer",
+        "Policy covers data collection, cookies, and contact",
+        "Page uses consistent dark/earthy premium styling"
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Embed comprehensive SEO meta tags in the app's HTML head (index.html or via React Helmet equivalent) including: title 'Bikrom Garments – Best Garments Shop in Sonarpur, Kolkata | Men's Fashion Clothing Store', meta description, and meta keywords covering all provided SEO terms: Fashion, Clothing Store, Clothing Brands, Men Clothing, Clothing and sales, Garments shop, Readymade garments, Under garments, XXXL Clothing, Summer Clothing, New fashion, Fashion Design, Fashion Designer, Fashion Designing, Best Garments Shop Near Me, Best Clothing Store Near Me, Best Garments Shop in Sonarpur, Best Garments Shop in Rajpur, Best Garments Shop in Narendrapur, Best Garments Shop in Garia, Best Garments Shop in Kolkata, Best Clothing Store in Sonarpur, Best Clothing Store in Rajpur, Best Clothing Store in Garia, Best Clothing Store in Narendrapur, Best Clothing Store in Kolkata.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Meta title includes brand name and key location keywords",
+        "Meta description is present and relevant",
+        "All provided SEO keywords appear in meta keywords tag",
+        "Open Graph tags are present for social sharing"
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Apply a dark/earthy premium visual theme inspired by The Bear House across all pages: use deep charcoal/near-black (#1a1a1a, #111) as primary background, warm off-white/cream (#f5f0e8) for body text, gold/champagne (#c9a84c, #d4a847) as accent color to complement the navy & gold logo, and dark brown/espresso (#2c1810) as secondary backgrounds. Use an elegant serif font for headings and clean sans-serif for body text. All product cards, banners, and sections must follow this premium aesthetic consistently.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-3",
+          "msg-4"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All pages use dark charcoal/black background",
+        "Gold accents are used for buttons, borders, and highlights",
+        "Cream/off-white text is used for readability",
+        "Typography uses serif headings and sans-serif body",
+        "Theme is consistent across all 5 pages, header, and footer"
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "text": "Set up React Router with routes for: / (Home), /shop (Shop/Collections), /contact (Contact Us), /refund-policy (Refund Policy), /privacy-policy (Privacy Policy). All pages must share the same Header and Footer layout wrapper.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All 5 routes render their respective pages",
+        "Header and Footer appear on every page",
+        "Navigation links route to the correct pages",
+        "404/unmatched routes redirect to Home"
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "text": "Render all generated images (logo, hero banner, product placeholder images, category images) as static assets from frontend/public/assets/generated/ across the website.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-6"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Logo renders correctly in header and footer",
+        "Hero banner image displays on Home page",
+        "Product and category images display on Shop page",
+        "All images load from /assets/generated/ path"
+      ]
+    }
+  ],
+  "constraints": [
+    "This is a catalog/showcase site — no payment gateway or checkout functionality",
+    "No backend state or data persistence is needed; all product data is static/hardcoded in frontend",
+    "Do not edit any files under frontend/src/hooks/ or frontend/src/components/ui/",
+    "All social media and contact links must use the exact URLs and details provided by the user"
+  ],
+  "nonGoals": [
+    "Payment gateway or Razorpay/Stripe integration",
+    "User authentication or login functionality",
+    "Shopping cart or order management system",
+    "Admin panel or product management CMS",
+    "Real-time chat or support widget",
+    "Actual map embed (only a Google Maps link is needed)"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Navy blue circular logo emblem with gold 'bg' calligraphic lettering and gold curved oval decorative lines on deep navy background, elegant premium fashion brand logo (bikrom-logo.dim_200x200.png)",
+      "Premium dark fashion store hero banner — dramatic dark charcoal background with warm golden light rays, elegant male model silhouette in stylish blazer, gold dust particles, luxury garments store atmosphere (hero-banner.dim_1920x900.png)",
+      "Premium men's shirt product placeholder — dark moody studio background, neatly folded or hung formal shirt in neutral tone, luxury fashion product photography style (product-shirt.dim_600x750.png)",
+      "Premium men's jeans product placeholder — dark moody studio background, folded denim jeans in classic blue, luxury fashion product photography style (product-jeans.dim_600x750.png)",
+      "Premium men's t-shirt product placeholder — dark moody studio background, folded plain crew-neck t-shirt in charcoal, luxury fashion product photography style (product-tshirt.dim_600x750.png)",
+      "Premium men's cotton trousers product placeholder — dark moody studio background, neatly folded chino trousers in beige, luxury fashion product photography style (product-trousers.dim_600x750.png)",
+      "Premium men's trackpants product placeholder — dark moody studio background, folded athletic trackpants in dark grey, luxury fashion product photography style (product-trackpants.dim_600x750.png)",
+      "Premium men's cargo joggers product placeholder — dark moody studio background, folded cargo joggers with visible pockets in olive green, luxury fashion product photography style (product-cargo.dim_600x750.png)",
+      "Premium men's blazer product placeholder — dark moody studio background, hung formal blazer in deep charcoal with gold buttons, luxury fashion product photography style (product-blazer.dim_600x750.png)",
+      "Premium men's jacket product placeholder — dark moody studio background, styled leather jacket in dark brown, luxury fashion product photography style (product-jacket.dim_600x750.png)",
+      "Premium men's hoodie product placeholder — dark moody studio background, folded pullover hoodie in deep navy, luxury fashion product photography style (product-hoodie.dim_600x750.png)",
+      "Premium men's sweatshirt product placeholder — dark moody studio background, folded crew-neck sweatshirt in earthy brown, luxury fashion product photography style (product-sweatshirt.dim_600x750.png)",
+      "Premium men's shorts product placeholder — dark moody studio background, folded casual shorts in khaki, luxury fashion product photography style (product-shorts.dim_600x750.png)",
+      "Premium men's polo t-shirt product placeholder — dark moody studio background, folded polo t-shirt in deep burgundy with contrasting collar, luxury fashion product photography style (product-polo.dim_600x750.png)",
+      "Dark premium fashion category banner for shirts — dramatic moody atmosphere, golden light accent, shirt garment closeup texture, dark background with gold typography space (category-shirts.dim_800x500.png)",
+      "Dark premium fashion category banner for outerwear jackets and blazers — dramatic moody atmosphere, golden light accent, outerwear draped elegantly, dark background (category-outerwear.dim_800x500.png)",
+      "Dark premium fashion category banner for casual wear hoodies sweatshirts — cozy warm moody atmosphere, dark background with soft golden glow (category-casual.dim_800x500.png)",
+      "Dark premium fashion category banner for bottoms jeans trousers — sleek dark background, neatly stacked folded bottoms with gold accent lighting (category-bottoms.dim_800x500.png)"
+    ],
+    "edits": []
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "frontend/index.html": "HTML entry point with comprehensive SEO meta tags, Open Graph/Twitter Card tags, and Google Fonts preload. Fixed HTML parse error by replacing unescaped apostrophes and ampersands with proper HTML entities (`&#39;`, `&amp;`, `&#8211;`).",
+  "frontend/src/index.css": "Global styles implementing the dark/earthy premium OKLCH color system with charcoal backgrounds, gold accents, cream text, and custom utility classes for the Bikrom Garments brand theme.",
+  "frontend/tailwind.config.js": "Extended Tailwind config with Playfair Display serif and Raleway sans-serif fonts, custom gold/charcoal/cream color palette, gold box shadows, and fade-in animation keyframes.",
+  "frontend/src/App.tsx": "Main app with TanStack Router setup — defines all 5 routes (Home, Shop, Contact, Refund Policy, Privacy Policy) with a shared Layout component wrapping Header and Footer, plus a catch-all redirect to Home.",
+  "frontend/src/components/Header.tsx": "Sticky header with logo, brand name, tagline top bar, desktop/mobile navigation, scroll-aware background, and a \"Shop Now\" CTA button with gold accent styling.",
+  "frontend/src/components/Footer.tsx": "Multi-column footer with logo, brand info, quick links, collections list, contact details, social icons (Facebook/Instagram/Phone/Email), and caffeine.ai attribution. Fixed the conflicting `font-sans font-serif` classnames on the tagline element by keeping only `font-serif`.",
+  "frontend/src/pages/Home.tsx": "Full home page with hero banner, features bar, featured collections grid, brand story section, 12-category shop grid, and a contact CTA banner — all in the dark/earthy premium theme.",
+  "frontend/src/pages/Shop.tsx": "Shop page displaying all 36 products across 12 categories with category filter tabs, product cards showing images/prices/tags, and a \"Contact to Order\" CTA linking to the contact page.",
+  "frontend/src/pages/Contact.tsx": "Contact page with address, phone, email, store hours, social links, Google Maps link, and an inquiry form that composes a mailto link with the submitted form data.",
+  "frontend/src/pages/RefundPolicy.tsx": "Comprehensive refund policy page covering return window, conditions, exchanges, defective items, refund process, and how to initiate returns — styled consistently with the premium dark theme.",
+  "frontend/src/pages/PrivacyPolicy.tsx": "Comprehensive privacy policy page covering data collection, usage, sharing, cookies, security, user rights, and contact information — styled consistently with the premium dark theme.",
+  "frontend/src/hooks/useQueries.ts": "Placeholder file for React Query hooks; no backend queries needed as this is a fully static catalog site."
+}

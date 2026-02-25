@@ -1,0 +1,152 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Premium e-commerce catalog website for Bikrom Garments. Dark/earthy Bear House inspired theme with navy blue & gold accents. Features 12 product categories with placeholder images and sample pricing (₹499–₹2,999). Catalog/showcase site (no payment gateway) with 5 pages: Home, Shop/Collections, Contact Us, Refund Policy, Privacy Policy. Includes SEO keywords, social media integrations (Facebook, Instagram), and contact details.",
+  "architectural_notes": [
+    "Static catalog/showcase site — no payment gateway or checkout; customers contact to order",
+    "Dark/earthy premium color palette inspired by The Bear House, complementing navy blue & gold logo",
+    "Navy blue circular 'bg' logo used prominently across all pages",
+    "Placeholder garment images used; pricing range ₹499–₹2,999 — owner can update later"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Navy blue circular logo emblem with gold 'bg' calligraphic lettering and gold curved oval decorative lines on deep navy background, elegant premium fashion brand logo (bikrom-logo.dim_200x200.png)\n- Premium dark fashion store hero banner — dramatic dark charcoal background with warm golden light rays, elegant male model silhouette in stylish blazer, gold dust particles, luxury garments store atmosphere (hero-banner.dim_1920x900.png)\n- Premium men's shirt product placeholder — dark moody studio background, neatly folded or hung formal shirt in neutral tone, luxury fashion product photography style (product-shirt.dim_600x750.png)\n- Premium men's jeans product placeholder — dark moody studio background, folded denim jeans in classic blue, luxury fashion product photography style (product-jeans.dim_600x750.png)\n- Premium men's t-shirt product placeholder — dark moody studio background, folded plain crew-neck t-shirt in charcoal, luxury fashion product photography style (product-tshirt.dim_600x750.png)\n- Premium men's cotton trousers product placeholder — dark moody studio background, neatly folded chino trousers in beige, luxury fashion product photography style (product-trousers.dim_600x750.png)\n- Premium men's trackpants product placeholder — dark moody studio background, folded athletic trackpants in dark grey, luxury fashion product photography style (product-trackpants.dim_600x750.png)\n- Premium men's cargo joggers product placeholder — dark moody studio background, folded cargo joggers with visible pockets in olive green, luxury fashion product photography style (product-cargo.dim_600x750.png)\n- Premium men's blazer product placeholder — dark moody studio background, hung formal blazer in deep charcoal with gold buttons, luxury fashion product photography style (product-blazer.dim_600x750.png)\n- Premium men's jacket product placeholder — dark moody studio background, styled leather jacket in dark brown, luxury fashion product photography style (product-jacket.dim_600x750.png)\n- Premium men's hoodie product placeholder — dark moody studio background, folded pullover hoodie in deep navy, luxury fashion product photography style (product-hoodie.dim_600x750.png)\n- Premium men's sweatshirt product placeholder — dark moody studio background, folded crew-neck sweatshirt in earthy brown, luxury fashion product photography style (product-sweatshirt.dim_600x750.png)\n- Premium men's shorts product placeholder — dark moody studio background, folded casual shorts in khaki, luxury fashion product photography style (product-shorts.dim_600x750.png)\n- Premium men's polo t-shirt product placeholder — dark moody studio background, folded polo t-shirt in deep burgundy with contrasting collar, luxury fashion product photography style (product-polo.dim_600x750.png)\n- Dark premium fashion category banner for shirts — dramatic moody atmosphere, golden light accent, shirt garment closeup texture, dark background with gold typography space (category-shirts.dim_800x500.png)\n- Dark premium fashion category banner for outerwear jackets and blazers — dramatic moody atmosphere, golden light accent, outerwear draped elegantly, dark background (category-outerwear.dim_800x500.png)\n- Dark premium fashion category banner for casual wear hoodies sweatshirts — cozy warm moody atmosphere, dark background with soft golden glow (category-casual.dim_800x500.png)\n- Dark premium fashion category banner for bottoms jeans trousers — sleek dark background, neatly stacked folded bottoms with gold accent lighting (category-bottoms.dim_800x500.png)",
+  "existing_features": [
+    {
+      "id": "feature-build-a-responsive-header-component-with-the-bikrom-garments-logo-frontend-public-assets-generated-bikrom-logo-dim-200x200-png-brand-name-bikrom-garments-tagline-where-your-fashion-becomes-a-trend-and-navigation-links-to-home-shop-contact-us-refund-policy-and-privacy-policy-pages-the-header-must-be-sticky-fixed-on-scroll",
+      "title": "Build a responsive Header component with the Bikrom Garments logo (frontend/public/assets/generated/bikrom-logo.dim_200x200.png), brand name 'BIKROM GARMENTS', tagline 'Where your fashion becomes a trend', and navigation links to Home, Shop, Contact Us, Refund Policy, and Privacy Policy pages. The header must be sticky/fixed on scroll.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-footer-component-that-includes-the-bikrom-garments-logo-brand-name-tagline-full-address-sonarpur-bazar-hazari-market-1st-floor-near-new-vishal-garments-kolkata-700150-and-social-contact-icons-with-working-links-facebook-https-www-facebook-com-share-1keephcqay-instagram-https-www-instagram-com-bikrom-garments-igsh-ownmmjjuota0mjc5-phone-91-7980363499-and-email-bikromdey-gmail-com-footer-links-to-refund-policy-and-privacy-policy-pages",
+      "title": "Build a Footer component that includes the Bikrom Garments logo, brand name, tagline, full address (Sonarpur Bazar, Hazari Market 1st Floor, Near New Vishal Garments, Kolkata - 700150), and social/contact icons with working links: Facebook (https://www.facebook.com/share/1KeEphCQAY/), Instagram (https://www.instagram.com/bikrom_garments?igsh=OWNmMjJuOTA0Mjc5), phone (+91-7980363499), and email (bikromdey@gmail.com). Footer links to Refund Policy and Privacy Policy pages.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-home-page-with-1-a-full-width-hero-banner-section-with-a-bold-headline-bikrom-garments-the-tagline-where-your-fashion-becomes-a-trend-and-a-cta-button-linking-to-the-shop-page-using-the-hero-banner-image-frontend-public-assets-generated-hero-banner-dim-1920x900-png-2-a-featured-collections-section-showcasing-4-highlighted-product-category-cards-using-the-collection-images-3-a-our-story-brand-story-section-with-a-short-description-about-bikrom-garments-4-a-shop-by-category-grid-section-showing-all-12-product-categories",
+      "title": "Build the Home page with: (1) A full-width hero banner section with a bold headline 'BIKROM GARMENTS', the tagline 'Where your fashion becomes a trend', and a CTA button linking to the Shop page, using the hero banner image (frontend/public/assets/generated/hero-banner.dim_1920x900.png); (2) A 'Featured Collections' section showcasing 4 highlighted product category cards using the collection images; (3) A 'Our Story' brand story section with a short description about Bikrom Garments; (4) A 'Shop by Category' grid section showing all 12 product categories.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-shop-collections-page-that-displays-all-12-product-categories-shirts-jeans-t-shirts-cotton-trousers-trackpants-cargo-joggers-blazer-jackets-hoodies-sweatshirts-shorts-polo-t-shirts-each-category-section-shows-at-least-3-product-cards-with-a-placeholder-garment-image-product-name-and-sample-pricing-between-499-2-999-include-a-category-filter-tab-bar-at-the-top-to-filter-by-category-each-product-card-shows-a-contact-to-order-button-that-links-to-the-contact-us-page",
+      "title": "Build the Shop/Collections page that displays all 12 product categories (Shirts, Jeans, T-shirts, Cotton Trousers, Trackpants, Cargo Joggers, Blazer, Jackets, Hoodies, Sweatshirts, Shorts, Polo T-shirts). Each category section shows at least 3 product cards with a placeholder garment image, product name, and sample pricing between ₹499–₹2,999. Include a category filter/tab bar at the top to filter by category. Each product card shows a 'Contact to Order' button that links to the Contact Us page.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-contact-us-page-with-full-address-sonarpur-bazar-hazari-market-1st-floor-near-new-vishal-garments-kolkata-700150-phone-number-91-7980363499-with-a-phone-icon-and-clickable-tel-link-email-bikromdey-gmail-com-with-an-email-icon-and-clickable-mailto-link-facebook-and-instagram-icons-with-their-respective-links-and-a-google-maps-link-for-the-address-include-a-simple-inquiry-form-with-fields-for-name-phone-email-and-message",
+      "title": "Build the Contact Us page with: full address (Sonarpur Bazar, Hazari Market 1st Floor, Near New Vishal Garments, Kolkata - 700150), phone number (+91-7980363499) with a phone icon and clickable tel: link, email (bikromdey@gmail.com) with an email icon and clickable mailto: link, Facebook and Instagram icons with their respective links, and a Google Maps link for the address. Include a simple inquiry form with fields for Name, Phone, Email, and Message.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-refund-policy-page-with-a-comprehensive-refund-and-return-policy-text-appropriate-for-a-garments-clothing-retail-store-in-india-covering-return-window-conditions-for-return-exchange-policy-and-how-to-initiate-a-return-directing-customers-to-contact-via-phone-or-email",
+      "title": "Build the Refund Policy page with a comprehensive refund and return policy text appropriate for a garments/clothing retail store in India, covering return window, conditions for return, exchange policy, and how to initiate a return (directing customers to contact via phone or email).",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-privacy-policy-page-with-a-comprehensive-privacy-policy-appropriate-for-an-indian-e-commerce-catalog-website-covering-data-collection-usage-third-party-sharing-cookies-and-contact-information-for-privacy-queries-bikromdey-gmail-com",
+      "title": "Build the Privacy Policy page with a comprehensive privacy policy appropriate for an Indian e-commerce catalog website, covering data collection, usage, third-party sharing, cookies, and contact information for privacy queries (bikromdey@gmail.com).",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-embed-comprehensive-seo-meta-tags-in-the-app-s-html-head-index-html-or-via-react-helmet-equivalent-including-title-bikrom-garments-best-garments-shop-in-sonarpur-kolkata-men-s-fashion-clothing-store-meta-description-and-meta-keywords-covering-all-provided-seo-terms-fashion-clothing-store-clothing-brands-men-clothing-clothing-and-sales-garments-shop-readymade-garments-under-garments-xxxl-clothing-summer-clothing-new-fashion-fashion-design-fashion-designer-fashion-designing-best-garments-shop-near-me-best-clothing-store-near-me-best-garments-shop-in-sonarpur-best-garments-shop-in-rajpur-best-garments-shop-in-narendrapur-best-garments-shop-in-garia-best-garments-shop-in-kolkata-best-clothing-store-in-sonarpur-best-clothing-store-in-rajpur-best-clothing-store-in-garia-best-clothing-store-in-narendrapur-best-clothing-store-in-kolkata",
+      "title": "Embed comprehensive SEO meta tags in the app's HTML head (index.html or via React Helmet equivalent) including: title 'Bikrom Garments – Best Garments Shop in Sonarpur, Kolkata | Men's Fashion Clothing Store', meta description, and meta keywords covering all provided SEO terms: Fashion, Clothing Store, Clothing Brands, Men Clothing, Clothing and sales, Garments shop, Readymade garments, Under garments, XXXL Clothing, Summer Clothing, New fashion, Fashion Design, Fashion Designer, Fashion Designing, Best Garments Shop Near Me, Best Clothing Store Near Me, Best Garments Shop in Sonarpur, Best Garments Shop in Rajpur, Best Garments Shop in Narendrapur, Best Garments Shop in Garia, Best Garments Shop in Kolkata, Best Clothing Store in Sonarpur, Best Clothing Store in Rajpur, Best Clothing Store in Garia, Best Clothing Store in Narendrapur, Best Clothing Store in Kolkata.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-dark-earthy-premium-visual-theme-inspired-by-the-bear-house-across-all-pages-use-deep-charcoal-near-black-1a1a1a-111-as-primary-background-warm-off-white-cream-f5f0e8-for-body-text-gold-champagne-c9a84c-d4a847-as-accent-color-to-complement-the-navy-gold-logo-and-dark-brown-espresso-2c1810-as-secondary-backgrounds-use-an-elegant-serif-font-for-headings-and-clean-sans-serif-for-body-text-all-product-cards-banners-and-sections-must-follow-this-premium-aesthetic-consistently",
+      "title": "Apply a dark/earthy premium visual theme inspired by The Bear House across all pages: use deep charcoal/near-black (#1a1a1a, #111) as primary background, warm off-white/cream (#f5f0e8) for body text, gold/champagne (#c9a84c, #d4a847) as accent color to complement the navy & gold logo, and dark brown/espresso (#2c1810) as secondary backgrounds. Use an elegant serif font for headings and clean sans-serif for body text. All product cards, banners, and sections must follow this premium aesthetic consistently.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-set-up-react-router-with-routes-for-home-shop-shop-collections-contact-contact-us-refund-policy-refund-policy-privacy-policy-privacy-policy-all-pages-must-share-the-same-header-and-footer-layout-wrapper",
+      "title": "Set up React Router with routes for: / (Home), /shop (Shop/Collections), /contact (Contact Us), /refund-policy (Refund Policy), /privacy-policy (Privacy Policy). All pages must share the same Header and Footer layout wrapper.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-render-all-generated-images-logo-hero-banner-product-placeholder-images-category-images-as-static-assets-from-frontend-public-assets-generated-across-the-website",
+      "title": "Render all generated images (logo, hero banner, product placeholder images, category images) as static assets from frontend/public/assets/generated/ across the website.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Home page with hero banner, featured collections, and brand story section",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Shop/Collections page with all 12 product categories, placeholder images, and pricing ₹499–₹2,999",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Contact Us page with phone (+91-7980363499), email (bikromdey@gmail.com), address, and map link",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Refund Policy page",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Privacy Policy page",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Header/footer with logo, tagline, Facebook and Instagram social icons with links, phone and email icons",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "SEO meta tags with all provided fashion/garments/location keywords",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Bikrom Garments",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

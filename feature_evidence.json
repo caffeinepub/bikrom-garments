@@ -1,0 +1,207 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-build-a-responsive-header-component-with-the-bikrom-garments-logo-frontend-public-assets-generated-bikrom-logo-dim-200x200-png-brand-name-bikrom-garments-tagline-where-your-fashion-becomes-a-trend-and-navigation-links-to-home-shop-contact-us-refund-policy-and-privacy-policy-pages-the-header-must-be-sticky-fixed-on-scroll",
+      "featureTitle": "Build a responsive Header component with the Bikrom Garments logo (frontend/public/assets/generated/bikrom-logo.dim_200x200.png), brand name 'BIKROM GARMENTS', tagline 'Where your fashion becomes a trend', and navigation links to Home, Shop, Contact Us, Refund Policy, and Privacy Policy pages. The header must be sticky/fixed on scroll.",
+      "files": [
+        "frontend/src/components/Header.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-a-footer-component-that-includes-the-bikrom-garments-logo-brand-name-tagline-full-address-sonarpur-bazar-hazari-market-1st-floor-near-new-vishal-garments-kolkata-700150-and-social-contact-icons-with-working-links-facebook-https-www-facebook-com-share-1keephcqay-instagram-https-www-instagram-com-bikrom-garments-igsh-ownmmjjuota0mjc5-phone-91-7980363499-and-email-bikromdey-gmail-com-footer-links-to-refund-policy-and-privacy-policy-pages",
+      "featureTitle": "Build a Footer component that includes the Bikrom Garments logo, brand name, tagline, full address (Sonarpur Bazar, Hazari Market 1st Floor, Near New Vishal Garments, Kolkata - 700150), and social/contact icons with working links: Facebook (https://www.facebook.com/share/1KeEphCQAY/), Instagram (https://www.instagram.com/bikrom_garments?igsh=OWNmMjJuOTA0Mjc5), phone (+91-7980363499), and email (bikromdey@gmail.com). Footer links to Refund Policy and Privacy Policy pages.",
+      "files": [
+        "frontend/src/components/Footer.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-the-home-page-with-1-a-full-width-hero-banner-section-with-a-bold-headline-bikrom-garments-the-tagline-where-your-fashion-becomes-a-trend-and-a-cta-button-linking-to-the-shop-page-using-the-hero-banner-image-frontend-public-assets-generated-hero-banner-dim-1920x900-png-2-a-featured-collections-section-showcasing-4-highlighted-product-category-cards-using-the-collection-images-3-a-our-story-brand-story-section-with-a-short-description-about-bikrom-garments-4-a-shop-by-category-grid-section-showing-all-12-product-categories",
+      "featureTitle": "Build the Home page with: (1) A full-width hero banner section with a bold headline 'BIKROM GARMENTS', the tagline 'Where your fashion becomes a trend', and a CTA button linking to the Shop page, using the hero banner image (frontend/public/assets/generated/hero-banner.dim_1920x900.png); (2) A 'Featured Collections' section showcasing 4 highlighted product category cards using the collection images; (3) A 'Our Story' brand story section with a short description about Bikrom Garments; (4) A 'Shop by Category' grid section showing all 12 product categories.",
+      "files": [
+        "frontend/src/pages/Home.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-the-shop-collections-page-that-displays-all-12-product-categories-shirts-jeans-t-shirts-cotton-trousers-trackpants-cargo-joggers-blazer-jackets-hoodies-sweatshirts-shorts-polo-t-shirts-each-category-section-shows-at-least-3-product-cards-with-a-placeholder-garment-image-product-name-and-sample-pricing-between-499-2-999-include-a-category-filter-tab-bar-at-the-top-to-filter-by-category-each-product-card-shows-a-contact-to-order-button-that-links-to-the-contact-us-page",
+      "featureTitle": "Build the Shop/Collections page that displays all 12 product categories (Shirts, Jeans, T-shirts, Cotton Trousers, Trackpants, Cargo Joggers, Blazer, Jackets, Hoodies, Sweatshirts, Shorts, Polo T-shirts). Each category section shows at least 3 product cards with a placeholder garment image, product name, and sample pricing between ₹499–₹2,999. Include a category filter/tab bar at the top to filter by category. Each product card shows a 'Contact to Order' button that links to the Contact Us page.",
+      "files": [
+        "frontend/src/pages/Shop.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-the-contact-us-page-with-full-address-sonarpur-bazar-hazari-market-1st-floor-near-new-vishal-garments-kolkata-700150-phone-number-91-7980363499-with-a-phone-icon-and-clickable-tel-link-email-bikromdey-gmail-com-with-an-email-icon-and-clickable-mailto-link-facebook-and-instagram-icons-with-their-respective-links-and-a-google-maps-link-for-the-address-include-a-simple-inquiry-form-with-fields-for-name-phone-email-and-message",
+      "featureTitle": "Build the Contact Us page with: full address (Sonarpur Bazar, Hazari Market 1st Floor, Near New Vishal Garments, Kolkata - 700150), phone number (+91-7980363499) with a phone icon and clickable tel: link, email (bikromdey@gmail.com) with an email icon and clickable mailto: link, Facebook and Instagram icons with their respective links, and a Google Maps link for the address. Include a simple inquiry form with fields for Name, Phone, Email, and Message.",
+      "files": [
+        "frontend/src/pages/Contact.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-the-refund-policy-page-with-a-comprehensive-refund-and-return-policy-text-appropriate-for-a-garments-clothing-retail-store-in-india-covering-return-window-conditions-for-return-exchange-policy-and-how-to-initiate-a-return-directing-customers-to-contact-via-phone-or-email",
+      "featureTitle": "Build the Refund Policy page with a comprehensive refund and return policy text appropriate for a garments/clothing retail store in India, covering return window, conditions for return, exchange policy, and how to initiate a return (directing customers to contact via phone or email).",
+      "files": [
+        "frontend/src/pages/RefundPolicy.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-the-privacy-policy-page-with-a-comprehensive-privacy-policy-appropriate-for-an-indian-e-commerce-catalog-website-covering-data-collection-usage-third-party-sharing-cookies-and-contact-information-for-privacy-queries-bikromdey-gmail-com",
+      "featureTitle": "Build the Privacy Policy page with a comprehensive privacy policy appropriate for an Indian e-commerce catalog website, covering data collection, usage, third-party sharing, cookies, and contact information for privacy queries (bikromdey@gmail.com).",
+      "files": [
+        "frontend/src/pages/PrivacyPolicy.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-embed-comprehensive-seo-meta-tags-in-the-app-s-html-head-index-html-or-via-react-helmet-equivalent-including-title-bikrom-garments-best-garments-shop-in-sonarpur-kolkata-men-s-fashion-clothing-store-meta-description-and-meta-keywords-covering-all-provided-seo-terms-fashion-clothing-store-clothing-brands-men-clothing-clothing-and-sales-garments-shop-readymade-garments-under-garments-xxxl-clothing-summer-clothing-new-fashion-fashion-design-fashion-designer-fashion-designing-best-garments-shop-near-me-best-clothing-store-near-me-best-garments-shop-in-sonarpur-best-garments-shop-in-rajpur-best-garments-shop-in-narendrapur-best-garments-shop-in-garia-best-garments-shop-in-kolkata-best-clothing-store-in-sonarpur-best-clothing-store-in-rajpur-best-clothing-store-in-garia-best-clothing-store-in-narendrapur-best-clothing-store-in-kolkata",
+      "featureTitle": "Embed comprehensive SEO meta tags in the app's HTML head (index.html or via React Helmet equivalent) including: title 'Bikrom Garments – Best Garments Shop in Sonarpur, Kolkata | Men's Fashion Clothing Store', meta description, and meta keywords covering all provided SEO terms: Fashion, Clothing Store, Clothing Brands, Men Clothing, Clothing and sales, Garments shop, Readymade garments, Under garments, XXXL Clothing, Summer Clothing, New fashion, Fashion Design, Fashion Designer, Fashion Designing, Best Garments Shop Near Me, Best Clothing Store Near Me, Best Garments Shop in Sonarpur, Best Garments Shop in Rajpur, Best Garments Shop in Narendrapur, Best Garments Shop in Garia, Best Garments Shop in Kolkata, Best Clothing Store in Sonarpur, Best Clothing Store in Rajpur, Best Clothing Store in Garia, Best Clothing Store in Narendrapur, Best Clothing Store in Kolkata.",
+      "files": [
+        "frontend/index.html"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-apply-a-dark-earthy-premium-visual-theme-inspired-by-the-bear-house-across-all-pages-use-deep-charcoal-near-black-1a1a1a-111-as-primary-background-warm-off-white-cream-f5f0e8-for-body-text-gold-champagne-c9a84c-d4a847-as-accent-color-to-complement-the-navy-gold-logo-and-dark-brown-espresso-2c1810-as-secondary-backgrounds-use-an-elegant-serif-font-for-headings-and-clean-sans-serif-for-body-text-all-product-cards-banners-and-sections-must-follow-this-premium-aesthetic-consistently",
+      "featureTitle": "Apply a dark/earthy premium visual theme inspired by The Bear House across all pages: use deep charcoal/near-black (#1a1a1a, #111) as primary background, warm off-white/cream (#f5f0e8) for body text, gold/champagne (#c9a84c, #d4a847) as accent color to complement the navy & gold logo, and dark brown/espresso (#2c1810) as secondary backgrounds. Use an elegant serif font for headings and clean sans-serif for body text. All product cards, banners, and sections must follow this premium aesthetic consistently.",
+      "files": [
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-set-up-react-router-with-routes-for-home-shop-shop-collections-contact-contact-us-refund-policy-refund-policy-privacy-policy-privacy-policy-all-pages-must-share-the-same-header-and-footer-layout-wrapper",
+      "featureTitle": "Set up React Router with routes for: / (Home), /shop (Shop/Collections), /contact (Contact Us), /refund-policy (Refund Policy), /privacy-policy (Privacy Policy). All pages must share the same Header and Footer layout wrapper.",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-10"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-render-all-generated-images-logo-hero-banner-product-placeholder-images-category-images-as-static-assets-from-frontend-public-assets-generated-across-the-website",
+      "featureTitle": "Render all generated images (logo, hero banner, product placeholder images, category images) as static assets from frontend/public/assets/generated/ across the website.",
+      "files": [
+        "frontend/src/components/Footer.tsx",
+        "frontend/src/components/Header.tsx",
+        "frontend/src/pages/Home.tsx",
+        "frontend/src/pages/Shop.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-11"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

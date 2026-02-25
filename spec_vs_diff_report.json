@@ -1,0 +1,96 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-25T01:40:39.339Z",
+  "summary": "The diff implements all major requirements for the Bikrom Garments catalog website. All 5 pages, header, footer, routing, SEO, theming, and image usage are present. The implementation is comprehensive and closely matches the build request. One minor gap is noted: the featured collections on the Home page use product images (product-blazer, product-hoodie, product-jeans) instead of the dedicated category banner images (category-outerwear, category-casual, category-bottoms) for 3 of the 4 cards. All other requirements appear well implemented.",
+  "missing_requirements": [
+    {
+      "requirement": "Featured Collections section should use the 4 dedicated category banner images (category-shirts, category-outerwear, category-casual, category-bottoms) for the 4 highlighted product category cards",
+      "reason": "The Home.tsx featuredCollections array uses product-blazer.dim_600x750.png, product-hoodie.dim_600x750.png, and product-jeans.dim_600x750.png for 3 of the 4 featured collection cards instead of the dedicated category banner images that were generated specifically for this purpose per REQ-3 and REQ-11.",
+      "evidence": [
+        "frontend/src/pages/Home.tsx"
+      ]
+    }
+  ],
+  "hallucinated_features": [
+    {
+      "description": "A top contact bar in the header showing phone and email addresses",
+      "reason": "The header includes a secondary top bar with the phone number and email address. REQ-1 only specified logo, brand name, tagline, and 5 navigation links.",
+      "evidence": [
+        "frontend/src/components/Header.tsx"
+      ]
+    },
+    {
+      "description": "A Shop Now CTA button in the header navigation area",
+      "reason": "REQ-1 does not specify a CTA button inside the header; only navigation links were requested.",
+      "evidence": [
+        "frontend/src/components/Header.tsx"
+      ]
+    },
+    {
+      "description": "Store hours displayed on the Contact page",
+      "reason": "REQ-5 does not mention displaying store hours. The Contact page includes a Clock icon and hours section not requested.",
+      "evidence": [
+        "frontend/src/pages/Contact.tsx"
+      ]
+    },
+    {
+      "description": "Features/trust bar section on the Home page with Quality Assured, Trusted Brand, Easy Returns, Best Prices",
+      "reason": "REQ-3 specifies hero banner, featured collections, brand story, and shop-by-category sections only. The features/trust bar is an additional section not requested.",
+      "evidence": [
+        "frontend/src/pages/Home.tsx"
+      ]
+    },
+    {
+      "description": "Contact CTA banner section at the bottom of the Home page",
+      "reason": "REQ-3 does not specify a contact CTA banner section on the Home page.",
+      "evidence": [
+        "frontend/src/pages/Home.tsx"
+      ]
+    },
+    {
+      "description": "Twitter Card meta tags in index.html",
+      "reason": "REQ-8 specifies Open Graph tags for social sharing but does not request Twitter Card tags.",
+      "evidence": [
+        "frontend/index.html"
+      ]
+    },
+    {
+      "description": "Product badge tags such as Bestseller, New, Trending, Sale, Premium on product cards",
+      "reason": "REQ-4 specifies product cards with image, name, and price only. Product badge tags were not requested.",
+      "evidence": [
+        "frontend/src/pages/Shop.tsx"
+      ]
+    },
+    {
+      "description": "Original strike-through pricing on product cards",
+      "reason": "REQ-4 specifies sample pricing between 499 and 2999 rupees but does not mention original or discounted pricing display.",
+      "evidence": [
+        "frontend/src/pages/Shop.tsx"
+      ]
+    }
+  ],
+  "confidence": 0.82,
+  "changed_files": [
+    "all_files_summary.json",
+    "backend/main.mo",
+    "frontend-file-summaries.txt",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/src/App.tsx",
+    "frontend/src/components/Footer.tsx",
+    "frontend/src/components/Header.tsx",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/hooks/useQueries.ts",
+    "frontend/src/index.css",
+    "frontend/src/main.tsx",
+    "frontend/src/pages/Contact.tsx",
+    "frontend/src/pages/Home.tsx",
+    "frontend/src/pages/PrivacyPolicy.tsx",
+    "frontend/src/pages/RefundPolicy.tsx",
+    "frontend/src/pages/Shop.tsx",
+    "frontend/tailwind.config.js",
+    "project_state.json"
+  ]
+}
